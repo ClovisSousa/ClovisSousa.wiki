@@ -1,2 +1,2 @@
-![Instagram](file:///C:/Users/CN/Pictures/Instagram-%C3%ADcone.png)
+![Instagram](https://www.termineseusestudos.com.br/wp-content/uploads/2020/01/Instagram-%C3%ADcone.png)
 
